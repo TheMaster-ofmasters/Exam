@@ -1,0 +1,55 @@
+@media (min-width: 768px) {
+    .header-search {
+        display: inline-flex;
+        min-width: 180px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+    }
+
+    .products-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .essentials-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .shop-grid-wrap {
+        grid-template-columns: 0.9fr 2.1fr;
+        align-items: flex-start;
+    }
+
+    .shop-products {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        text-align: right;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .shop-title {
+        font-size: 24px;
+    }
+
+    .login-card {
+        padding: 30px 26px 30px;
+    }
+}
